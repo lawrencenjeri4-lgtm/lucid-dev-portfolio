@@ -1,52 +1,12 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { title: "Kenya Ultra", description: "A WhatsApp automation project by Lawrence Njeri." };
+
 export default function KenyaUltra() {
   return (
-    <main className="page">
-      <p className="eyebrow">FEATURED PROJECT</p>
-
-      <h1>Kenya-Ultra</h1>
-
-      <p className="page-description">
-        A WhatsApp automation bot built to provide powerful tools,
-        entertainment, automation and group management features.
-      </p>
-
-      <section className="project-details">
-        <div>
-          <h2>About</h2>
-          <p>
-            Kenya-Ultra is a Node.js WhatsApp bot built with Baileys. It
-            includes a wide range of commands, automation features and
-            deployment options.
-          </p>
-        </div>
-
-        <div>
-          <h2>Technology</h2>
-          <p>Node.js · TypeScript · JavaScript · Baileys · APIs</p>
-        </div>
-
-        <div>
-          <h2>Official Links</h2>
-
-          <div className="project-links">
-            <a
-              href="https://github.com/lawrencenjeri4-lgtm/Kenya-ultra"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub ↗
-            </a>
-
-            <a
-              href="https://kenya-ultra-web.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Website ↗
-            </a>
-          </div>
-        </div>
-      </section>
+    <main className="page-shell">
+      <section className="page-hero"><p className="eyebrow">FEATURED PROJECT / 01</p><h1>Kenya <span>Ultra.</span></h1><p>A WhatsApp automation project exploring interactive commands, group tools, automation and a connected web experience.</p><div className="hero-actions"><a className="button button-primary" href="https://github.com/lawrencenjeri4-lgtm/Kenya-ultra" target="_blank" rel="noreferrer">View repository ↗</a><a className="button button-ghost" href="https://kenya-ultra-web.vercel.app" target="_blank" rel="noreferrer">Project website ↗</a></div></section>
+      <section className="detail-panel"><div><p className="eyebrow">OVERVIEW</p><h2>Making messaging <span>more useful.</span></h2><p>Kenya Ultra is one of my ongoing explorations into messaging automation. The project has involved bot commands, deployment, connection management and a companion web experience.</p></div><div className="detail-facts"><span><small>AREA</small>Messaging automation</span><span><small>LANGUAGE</small>JavaScript</span><span><small>FOCUS</small>Bot features & deployment</span></div></section>
     </main>
   );
 }
