@@ -1,65 +1,65 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import StructuredData from "@/components/StructuredData";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.com"),
+const siteUrl = "https://lucid.is-a.dev";
 
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Lucid Dev — Developer & Builder",
+    default: "Lawrence Njeri | Lucid Dev — Developer & Builder",
     template: "%s | Lucid Dev",
   },
-
   description:
-    "Lucid Dev is the official portfolio of a developer building software, automation tools, digital products and communities.",
-
+    "I'm Lawrence Njeri, a developer from Kenya building automation tools, bots, AI experiments, web applications and useful digital products.",
   keywords: [
+    "Lawrence Njeri",
     "Lucid Dev",
-    "Lucid Developer",
+    "developer Kenya",
     "software developer",
-    "web developer",
+    "web development",
+    "WhatsApp bots",
+    "Telegram bots",
     "automation",
-    "Kenya-Ultra",
+    "AI projects",
+    "JavaScript",
+    "Python",
   ],
-
-  authors: [{ name: "Lucid Dev" }],
-  creator: "Lucid Dev",
+  authors: [{ name: "Lawrence Njeri" }],
+  creator: "Lawrence Njeri",
   publisher: "Lucid Dev",
-
-  robots: {
-    index: true,
-    follow: true,
-  },
-
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   openGraph: {
     type: "website",
-    title: "Lucid Dev — Developer & Builder",
+    url: siteUrl,
+    title: "Lawrence Njeri | Lucid Dev",
     description:
-      "Official Lucid Dev portfolio, projects and online communities.",
+      "Developer building automation, bots, AI experiments and web experiences.",
     siteName: "Lucid Dev",
+    images: [{ url: "/og-card.svg", width: 1200, height: 630, alt: "Lawrence Njeri — Lucid Dev" }],
   },
-
   twitter: {
     card: "summary_large_image",
-    title: "Lucid Dev — Developer & Builder",
+    title: "Lawrence Njeri | Lucid Dev",
     description:
-      "Official Lucid Dev portfolio, projects and online communities.",
+      "Developer building automation, bots, AI experiments and web experiences.",
   },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body>
-  <StructuredData />
-  <Navbar />
-  {children}
-</body>
+        <StructuredData />
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
-  }
+}
